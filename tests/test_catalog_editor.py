@@ -178,7 +178,7 @@ def test_editable_catalog_path(tmp_path):
 
 
 def test_store_names_has_all_five_stores_with_catalog_spelling(catalog):
-    assert ce.store_names(catalog) == ["Sitio São João", "Palmeiras", "Sapiranga", "pedras", "Mix Cosméticos"]
+    assert ce.store_names(catalog) == ["Sitio São João", "Palmeiras", "Sapiranga", "pedras", "Mix Cosméticos", "Fonte da Economia"]
 
 
 def test_product_can_be_added_to_mix_cosmeticos(catalog):

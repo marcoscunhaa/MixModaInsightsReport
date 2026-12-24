@@ -37,7 +37,7 @@ Sem Windows à mão: o GitHub Actions gera o `.exe` sozinho a cada push (workflo
 - Produtos sem venda no período usam o **preço de venda atual da planilha de estoque (coluna F)**. A regra de 2x o preço de compra só vale quando essa coluna vier vazia.
 - O valor em estoque continua sendo quantidade em estoque × preço de compra da planilha de estoque.
 - A classificação oficial por loja + código + descrição está incorporada em `data/catalogo_produtos_estoque_geral.json`.
-- A análise permite selecionar até cinco lojas, uma vez cada: Sitio São João, Palmeiras, Sapiranga, Pedras e Mix Cosméticos. A lista fica em `core/stores.py` e é usada em todos os seletores de loja.
+- A análise permite selecionar até seis lojas, uma vez cada: Sitio São João, Palmeiras, Sapiranga, Pedras, Mix Cosméticos e Fonte da Economia. A lista fica em `core/stores.py` e é usada em todos os seletores de loja.
 - Explorador hierárquico: **Grupo → Subclasse → Produto → Detalhes**.
 
 ## Última análise
