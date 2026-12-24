@@ -14,8 +14,8 @@ def test_barcode_sort_is_numeric_and_puts_empty_last():
 
 
 def test_stores_follow_official_order_with_any_spelling():
-    names = ["pedras", "Mix Cosméticos", "Palmeiras", "SITIO SAO JOAO", "Sapiranga"]
-    assert order_stores(names) == ["SITIO SAO JOAO", "Palmeiras", "Sapiranga", "pedras", "Mix Cosméticos"]
+    names = ["Fonte da Economia", "pedras", "Mix Cosméticos", "Palmeiras", "SITIO SAO JOAO", "Sapiranga"]
+    assert order_stores(names) == ["SITIO SAO JOAO", "Palmeiras", "Sapiranga", "pedras", "Mix Cosméticos", "Fonte da Economia"]
     assert store_rank("Cosméticos") == 4
     assert order_stores(["Loja Nova", "Pedras"]) == ["Pedras", "Loja Nova"]
 

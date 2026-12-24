@@ -1,11 +1,13 @@
 """Lojas da rede. Todos os selects de loja do app usam esta lista.
 
 A ordem de STORES é a ordem de exibição em todo o app (colunas, filtros,
-chips e listas): Sitio São João, Palmeiras, Sapiranga, Pedras, Cosméticos.
+chips e listas): Sitio São João, Palmeiras, Sapiranga, Pedras, Cosméticos,
+Fonte da Economia.
 """
 from utils.normalization import normalize_text
 
-STORES = ("Sitio São João", "Palmeiras", "Sapiranga", "Pedras", "Mix Cosméticos")
+STORES = ("Sitio São João", "Palmeiras", "Sapiranga", "Pedras", "Mix Cosméticos",
+          "Fonte da Economia")
 
 _RANK = {normalize_text(store): index for index, store in enumerate(STORES)}
 
